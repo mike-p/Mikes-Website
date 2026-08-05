@@ -1,21 +1,27 @@
 User-agent: *
 Allow: /
+Disallow: /edward-mullins-health/
 
 # Explicitly allow AI crawlers
 User-agent: GPTBot
 Allow: /
+Disallow: /edward-mullins-health/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /edward-mullins-health/
 
 User-agent: CCBot
 Allow: /
+Disallow: /edward-mullins-health/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /edward-mullins-health/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /edward-mullins-health/
 
 # Disallow technical directories
 Disallow: /includes/
