@@ -19,7 +19,15 @@ REPO = Path(__file__).resolve().parents[1]
 ENV_FILE = REPO / ".deploy.env"
 ENV_EXAMPLE = REPO / ".deploy.env.example"
 
-SKIP_DIR_NAMES = {".git", "node_modules", ".cursor", ".vscode", ".idea", "scripts"}
+SKIP_DIR_NAMES = {
+    ".git",
+    "node_modules",
+    ".cursor",
+    ".vscode",
+    ".idea",
+    "scripts",
+    "stitch-export",
+}
 SKIP_FILES = {
     "package.json",
     "package-lock.json",
@@ -28,6 +36,8 @@ SKIP_FILES = {
     ".php-cs-fixer.cache",
     ".deploy.env",
     ".deploy.env.example",
+    ".env",
+    ".env.local",
 }
 SKIP_SUFFIXES = {".code-workspace", ".bak"}
 
