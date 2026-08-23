@@ -12,6 +12,20 @@ if ($uri === '/') {
 $docRoot = __DIR__;
 $filePath = realpath($docRoot . $uri);
 
+// Legacy redirects (mirror .htaccess Step 3 — built-in server ignores .htaccess)
+$legacyRedirects = [
+    '/contact' => '/hire-me',
+    '/skills' => '/hire-me',
+    '/about' => '/hire-me',
+    '/strategy' => '/product-strategy',
+    '/product-team-vibe-coding' => '/product-team-AI-vibe-coding',
+    '/interests' => '/journal',
+];
+if (isset($legacyRedirects[$uri])) {
+    header('Location: ' . $legacyRedirects[$uri], true, 301);
+    exit;
+}
+
 // Serve static files if they exist (css, js, images, etc.)
 if ($filePath && is_file($filePath)) {
     return false; // let the built-in server handle it
