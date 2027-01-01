@@ -85,7 +85,7 @@ include __DIR__ . '/includes/http-headers.php';
 							<div class="template-card">
 								<h3 class="template-title">Impact Assessment</h3>
 								<p>Framework for measuring and communicating product impact</p>
-								<a href="/template/impact-assessment" class="template-link">Use Template →</a>
+								<a href="/template/impact-assessment-template" class="template-link">Use Template →</a>
 							</div>
 						</div>
 					</div>
